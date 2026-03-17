@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Mobility Solution | Advanced Global Fleet</title>
+    <meta name="description" content="Advanced Global Fleet provides top-tier enterprise mobility solutions to manage your workforce, devices, and vehicles efficiently.">
+    <meta name="keywords" content="enterprise mobility solution, fleet management, mobile workforce, MDM, corporate mobility">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    
+    <!-- Schema.org Microdata -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Advanced Global Fleet",
+      "url": "https://advancedglobalfleet.com/",
+      "logo": "https://advancedglobalfleet.com/favicon.ico",
+      "description": "Leading provider of enterprise mobility solutions for global businesses.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-800-555-0199",
+        "contactType": "Customer Service"
+      }
+    }
+    </script>
+
+    <style>
+        /* Color Palette: #78c0e0, #449dd1, #192bc2, #150578, #0e0e52 */
+        :root {
+            --color-light-blue: #78c0e0;
+            --color-blue: #449dd1;
+            --color-royal: #192bc2;
+            --color-dark: #150578;
+            --color-navy: #0e0e52;
+            --text-main: #333333;
+            --bg-light: #f8f9fa;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-main);
+            line-height: 1.6;
+            background-color: #ffffff;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--color-royal);
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--color-blue);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--color-navy);
+            color: #ffffff;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--color-light-blue);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--color-light-blue);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--color-navy) 0%, var(--color-dark) 100%);
+            color: #ffffff;
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: var(--color-light-blue);
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem auto;
+            color: #e0e0e0;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--color-blue);
+            color: #ffffff;
+            padding: 0.8rem 2rem;
+            border-radius: 4px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: var(--color-light-blue);
+            color: var(--color-navy);
+        }
+
+        /* Sections */
+        .section {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--color-dark);
+            margin-bottom: 3rem;
+        }
+
+        .bg-alt {
+            background-color: var(--bg-light);
+        }
+
+        /* Core Content Block */
+        .core-content {
+            background-color: #ffffff;
+            border-left: 5px solid var(--color-royal);
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            font-size: 1.1rem;
+        }
+
+        .core-content p {
+            margin-bottom: 1.5rem;
+        }
+
+        /* Grid Layouts */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            border-top: 4px solid var(--color-blue);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--color-dark);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        /* Testimonials */
+        .testimonial {
+            font-style: italic;
+            color: #555;
+            position: relative;
+        }
+        .testimonial::before {
+            content: """;
+            font-size: 3rem;
+            color: var(--color-light-blue);
+            position: absolute;
+            top: -10px;
+            left: -15px;
+            opacity: 0.5;
+        }
+        .testimonial-author {
+            margin-top: 1rem;
+            font-weight: bold;
+            color: var(--color-royal);
+            font-style: normal;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--color-navy);
+            color: #ffffff;
+            text-align: center;
+            padding: 3rem 0;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            margin-bottom: 1rem;
+            color: #cccccc;
+        }
+
+        footer a {
+            color: var(--color-light-blue);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header .container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1rem;
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">Advanced Global Fleet</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Empowering Your Mobile Workforce</h1>
+            <p>Advanced Global Fleet delivers cutting-edge technology to optimize, secure, and manage your corporate assets worldwide.</p>
+            <a href="#services" class="btn">Explore Our Services</a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto; font-size: 1.1rem;">
+                Advanced Global Fleet is a premier provider of technology solutions designed to optimize and secure your mobile assets. With years of industry experience, we help organizations navigate the complexities of modern business transportation and device management. Our mission is to drive your business forward with confidence, control, and unparalleled efficiency.
+            </p>
+        </div>
+    </section>
+
+    <!-- Core SEO Content Section -->
+    <section class="section bg-alt">
+        <div class="container">
+            <div class="core-content">
+                <p>
+                    In today's fast-paced corporate landscape, managing a distributed workforce and a fleet of devices or vehicles requires more than just basic tracking. It demands a comprehensive <a href="https://servreality.com/enterprise-mobility-solution/">enterprise mobility solutions</a> that integrates seamlessly with your existing infrastructure. At Advanced Global Fleet, we understand that true efficiency comes from visibility, control, and optimization. Implementing an effective <strong>enterprise mobility solution</strong> is no longer a luxury; it is an absolute necessity for businesses aiming to stay competitive in a global market.
+                </p>
+                <p>
+                    Our comprehensive enterprise mobility solutions are designed to adapt to the unique needs of your business, whether you are managing a fleet of delivery vehicles across the country or a network of corporate smartphones and tablets. We provide end-to-end visibility, ensuring that every asset is accounted for and operating at peak performance. With our cutting-edge technology, you can monitor vehicle diagnostics, track location data, and enforce security policies on mobile devices from a single, centralized dashboard.
+                </p>
+                <p>
+                    But we offer more than just software. Advanced Global Fleet is committed to delivering a holistic approach to mobility. We understand that an effective strategy requires seamless integration with your existing IT infrastructure and business processes. Our team of experts works closely with you to design, deploy, and support a tailored strategy that aligns with your corporate objectives. From initial consultation to ongoing maintenance, we are dedicated to your success.
+                </p>
+                <p>
+                    Security is a paramount concern for any organization deploying mobile assets. Our platforms include robust encryption, remote wipe capabilities, and strict access controls to protect your sensitive corporate data. By leveraging our industry-leading tools, you can mitigate risks and ensure compliance with stringent data protection regulations. Furthermore, optimizing your mobile workforce leads to significant improvements in productivity and customer satisfaction. Real-time routing and dispatching minimize downtime and fuel consumption, while mobile access to corporate resources empowers your employees to make informed decisions on the go.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Fleet Tracking & Analytics</h3>
+                    <p>Gain real-time insights into your vehicle locations, fuel consumption, and driver behavior to optimize routes and reduce operational costs.</p>
+                </div>
+                <div class="card">
+                    <h3>Mobile Device Management</h3>
+                    <p>Secure and manage corporate smartphones, tablets, and laptops. Enforce security policies, deploy applications, and protect sensitive data remotely.</p>
+                </div>
+                <div class="card">
+                    <h3>Secure Communications</h3>
+                    <p>Ensure your distributed workforce stays connected safely with encrypted messaging and secure access to corporate networks from anywhere in the world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Client Testimonials</h2>
+            <div class="grid">
+                <div class="card">
+                    <p class="testimonial">Advanced Global Fleet transformed how we manage our delivery vehicles. The real-time analytics have saved us thousands in fuel costs. Highly recommended!</p>
+                    <p class="testimonial-author">- John D., Logistics Director</p>
+                </div>
+                <div class="card">
+                    <p class="testimonial">The best enterprise mobility solution we have ever implemented. Our IT team now has full control over our remote devices, ensuring our data is always secure.</p>
+                    <p class="testimonial-author">- Sarah W., Chief Information Officer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="section">
+        <div class="container">
+            <h2 class="section-title">Latest from Our Blog</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>5 Reasons Your Business Needs an Enterprise Mobility Solution</h3>
+                    <p>Discover how modern mobility platforms can reduce costs, improve security, and boost productivity across your entire organization.</p>
+                    <a href="/blog-1.html" style="display: inline-block; margin-top: 1rem; font-weight: bold;">Read More &rarr;</a>
+                </div>
+                <div class="card">
+                    <h3>Securing Your Mobile Workforce in 2026</h3>
+                    <p>Learn about the latest threats to mobile corporate data and how advanced encryption and MDM policies can keep your business safe.</p>
+                    <a href="/blog-2.html" style="display: inline-block; margin-top: 1rem; font-weight: bold;">Read More &rarr;</a>
+                </div>
+                <div class="card">
+                    <h3>Reducing Fleet Costs with Real-Time Analytics</h3>
+                    <p>Explore how data-driven decision making and route optimization are revolutionizing the logistics and transportation industry.</p>
+                    <a href="/blog-3.html" style="display: inline-block; margin-top: 1rem; font-weight: bold;">Read More &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Advanced Global Fleet. All rights reserved.</p>
+            <p>
+                <a href="#home">Home</a> | 
+                <a href="#about">About</a> | 
+                <a href="#services">Services</a> | 
+                <a href="#blog">Blog</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
